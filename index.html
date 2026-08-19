@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Present Simple & Question Words – A1 Revision (Interactive)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: #fafafa;
+        }
+        h1 {
+            color: #1a5276;
+            border-bottom: 3px solid #1a5276;
+            padding-bottom: 10px;
+        }
+        .vocab {
+            background: #eaf2f8;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+        .vocab h2 {
+            margin-top: 0;
+            color: #1a5276;
+        }
+        .grammar-reminder {
+            background: #fef9e7;
+            border-left: 5px solid #f1c40f;
+            padding: 10px 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+        }
+        .exercise {
+            margin: 25px 0;
+            background: white;
+            padding: 15px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+        }
+        .exercise h2 {
+            color: #1a5276;
+            border-bottom: 2px solid #aed6f1;
+            padding-bottom: 5px;
+            margin-top: 0;
+        }
+        ol,
+        ul {
+            margin: 10px 0;
+        }
+        li {
+            margin-bottom: 10px;
+        }
+        input[type="text"] {
+            width: 100%;
+            max-width: 400px;
+            padding: 8px;
+            margin: 5px 0;
+            border: 2px solid #bdc3c7;
+            border-radius: 5px;
+            font-size: 16px;
+            transition: border-color 0.2s, background 0.2s;
+        }
+        input[type="text"].small {
+            width: 120px;
+            max-width: 120px;
+            display: inline-block;
+        }
+        .check-btn {
+            background: #1a5276;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: background 0.3s;
+        }
+        .check-btn:hover {
+            background: #154360;
+        }
+        .correct {
+            background: #d4efdf;
+            border-color: #28b463;
+        }
+        .incorrect {
+            background: #fadbd8;
+            border-color: #e74c3c;
+        }
+        .score {
+            font-weight: bold;
+            margin-left: 10px;
+            color: #1a5276;
+        }
+        .feedback {
+            margin-top: 5px;
+            font-style: italic;
+            color: #555;
+        }
+        .name-date {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .name-date span {
+            font-weight: bold;
+        }
+        .small-note {
+            font-size: 0.85em;
+            color: #777;
+            margin-top: 5px;
+        }
+        .reset-btn {
+            background: #7f8c8d;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 5px;
+            font-size: 14px;
+            cursor: pointer;
+            margin-left: 10px;
+            transition: background 0.3s;
+        }
+        .reset-btn:hover {
+            background: #5d6d7e;
+        }
+        .ex-header {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .ex-header h2 {
+            margin: 0;
+        }
+        .ex-header .reset-btn {
+            margin-left: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Present Simple & Question Words – A1 Revision (Interactive)</h1>
+
+    <div class="name-date">
+        <div><span>Name:</span> <input type="text" style="width: 200px; display: inline-block;"></div>
+        <div><span>Date:</span> <input type="text" style="width: 150px; display: inline-block;"></div>
+    </div>
+
+    <div class="vocab">
+        <h2>Vocabulary Box</h2>
+        <p><strong>Verbs / Verb phrases:</strong> ride, walk the dog, wake up, do gardening, have a sauna, have a shower, put, run, write, read</p>
+        <p><strong>Nouns:</strong> friend, tissues, wipes, sunglasses, earphones</p>
+    </div>
+
+    <div class="grammar-reminder">
+        <strong>Grammar reminder:</strong><br>
+        • Present Simple positive: <strong>I / you / we / they</strong> + verb (no -s) | <strong>he / she / it</strong> + verb + <strong>-s</strong><br>
+        • Negative: <strong>don't / doesn't</strong> + verb (base form)<br>
+        • Yes/No questions: <strong>Do / Does</strong> + subject + verb (base form)?<br>
+        • Wh-questions: <strong>Question word</strong> + do/does + subject + verb?<br>
+        • Who-questions (subject): <strong>Who</strong> + verb (+ -s for he/she/it)? <em>Who wakes up early?</em>
+    </div>
+
+    <!-- EXERCISE 1 -->
+    <div class="exercise" id="exercise1">
+        <div class="ex-header">
+            <h2>Exercise 1. Positive Sentences</h2>
+            <button class="reset-btn" onclick="resetExercise(1)">Сбросить</button>
+        </div>
+        <p>Complete the sentences with the correct Present Simple form of the verbs in brackets.</p>
+        <ol>
+            <li>I <input type="text" id="ex1-1" class="small"> (wake up) at 7 o'clock every day.</li>
+            <li>My friend <input type="text" id="ex1-2" class="small"> (walk the dog) in the park.</li>
+            <li>We <input type="text" id="ex1-3" class="small"> (ride) our bikes on Sundays.</li>
+            <li>He <input type="text" id="ex1-4" class="small"> (run) in the morning.</li>
+            <li>She <input type="text" id="ex1-5" class="small"> (write) emails at work.</li>
+            <li>They <input type="text" id="ex1-6" class="small"> (read) books before bed.</li>
+            <li>My mum <input type="text" id="ex1-7" class="small"> (do gardening) on Saturdays.</li>
+            <li>I <input type="text" id="ex1-8" class="small"> (have) a shower every morning.</li>
+            <li>He <input type="text" id="ex1-9" class="small"> (have) a sauna after sport.</li>
+            <li>You <input type="text" id="ex1-10" class="small"> (put) tissues, wipes, sunglasses and earphones in your bag.</li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(1)">Проверить</button>
+        <span id="score1" class="score"></span>
+    </div>
+
+    <!-- EXERCISE 2 -->
+    <div class="exercise" id="exercise2">
+        <div class="ex-header">
+            <h2>Exercise 2. Negative Sentences</h2>
+            <button class="reset-btn" onclick="resetExercise(2)">Сбросить</button>
+        </div>
+        <p>Make these sentences negative. Use <strong>don't</strong> or <strong>doesn't</strong>.</p>
+        <ol>
+            <li>I ride a bike to school. → <input type="text" id="ex2-1"></li>
+            <li>She walks the dog in the evening. → <input type="text" id="ex2-2"></li>
+            <li>They do gardening on Sunday. → <input type="text" id="ex2-3"></li>
+            <li>He runs fast. → <input type="text" id="ex2-4"></li>
+            <li>We write letters. → <input type="text" id="ex2-5"></li>
+            <li>You read books every day. → <input type="text" id="ex2-6"></li>
+            <li>My friend has a sauna every day. → <input type="text" id="ex2-7"></li>
+            <li>I wake up at 6 o'clock. → <input type="text" id="ex2-8"></li>
+            <li>She has a shower in the morning. → <input type="text" id="ex2-9"></li>
+            <li>He puts tissues, wipes, sunglasses and earphones in his bag. → <input type="text" id="ex2-10"></li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(2)">Проверить</button>
+        <span id="score2" class="score"></span>
+    </div>
+
+    <!-- EXERCISE 3 -->
+    <div class="exercise" id="exercise3">
+        <div class="ex-header">
+            <h2>Exercise 3. Yes / No Questions</h2>
+            <button class="reset-btn" onclick="resetExercise(3)">Сбросить</button>
+        </div>
+        <p>Make questions. Then write a short answer with <strong>✓</strong> (yes) or <strong>✗</strong> (no).</p>
+        <ol>
+            <li>you / wake up / early? ✓<br>
+                Question: <input type="text" id="ex3-q1"><br>
+                Answer: <input type="text" id="ex3-a1"></li>
+            <li>she / walk the dog / after school? ✗<br>
+                Question: <input type="text" id="ex3-q2"><br>
+                Answer: <input type="text" id="ex3-a2"></li>
+            <li>they / ride their bikes / in the park? ✓<br>
+                Question: <input type="text" id="ex3-q3"><br>
+                Answer: <input type="text" id="ex3-a3"></li>
+            <li>he / write / in his notebook? ✗<br>
+                Question: <input type="text" id="ex3-q4"><br>
+                Answer: <input type="text" id="ex3-a4"></li>
+            <li>you / read / books? ✓<br>
+                Question: <input type="text" id="ex3-q5"><br>
+                Answer: <input type="text" id="ex3-a5"></li>
+            <li>your friend / run / in the morning? ✓<br>
+                Question: <input type="text" id="ex3-q6"><br>
+                Answer: <input type="text" id="ex3-a6"></li>
+            <li>she / put / her earphones / in her bag? ✗<br>
+                Question: <input type="text" id="ex3-q7"><br>
+                Answer: <input type="text" id="ex3-a7"></li>
+            <li>we / have / a shower / every day? ✓<br>
+                Question: <input type="text" id="ex3-q8"><br>
+                Answer: <input type="text" id="ex3-a8"></li>
+            <li>he / have / a sauna / on Fridays? ✗<br>
+                Question: <input type="text" id="ex3-q9"><br>
+                Answer: <input type="text" id="ex3-a9"></li>
+            <li>they / do gardening / at the weekend? ✓<br>
+                Question: <input type="text" id="ex3-q10"><br>
+                Answer: <input type="text" id="ex3-a10"></li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(3)">Проверить</button>
+        <span id="score3" class="score"></span>
+    </div>
+
+    <!-- EXERCISE 4 -->
+    <div class="exercise" id="exercise4">
+        <div class="ex-header">
+            <h2>Exercise 4. Wh-Questions</h2>
+            <button class="reset-btn" onclick="resetExercise(4)">Сбросить</button>
+        </div>
+        <p>Write a question for each answer. Use the question word in brackets.</p>
+        <ol>
+            <li><strong>(What time)</strong> <input type="text" id="ex4-1">? — I wake up at 7 o'clock.</li>
+            <li><strong>(Where)</strong> <input type="text" id="ex4-2">? — She walks the dog in the park.</li>
+            <li><strong>(When)</strong> <input type="text" id="ex4-3">? — He does gardening on Sundays.</li>
+            <li><strong>(Why)</strong> <input type="text" id="ex4-4">? — They ride their bikes because it's fun.</li>
+            <li><strong>(How often)</strong> <input type="text" id="ex4-5">? — My friend runs three times a week.</li>
+            <li><strong>(What)</strong> <input type="text" id="ex4-6">? — I put tissues, wipes, sunglasses and earphones in my bag.</li>
+            <li><strong>(When)</strong> <input type="text" id="ex4-7">? — We have a sauna on Friday.</li>
+            <li><strong>(Why)</strong> <input type="text" id="ex4-8">? — You read before bed because it helps you sleep.</li>
+            <li><strong>(Where)</strong> <input type="text" id="ex4-9">? — She writes letters at her desk.</li>
+            <li><strong>(How often)</strong> <input type="text" id="ex4-10">? — He has a shower twice a day.</li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(4)">Проверить</button>
+        <span id="score4" class="score"></span>
+    </div>
+
+    <!-- EXERCISE 5 -->
+    <div class="exercise" id="exercise5">
+        <div class="ex-header">
+            <h2>Exercise 5. Who-Questions (Subject Questions)</h2>
+            <button class="reset-btn" onclick="resetExercise(5)">Сбросить</button>
+        </div>
+        <p>Write a question with <strong>Who</strong> for each answer. Remember: <em>Who + verb (+ -s for he/she/it)</em>.</p>
+        <ol>
+            <li><input type="text" id="ex5-1">? — My sister wakes up early.</li>
+            <li><input type="text" id="ex5-2">? — My brother walks the dog.</li>
+            <li><input type="text" id="ex5-3">? — My grandpa does gardening.</li>
+            <li><input type="text" id="ex5-4">? — My friend runs in the park.</li>
+            <li><input type="text" id="ex5-5">? — My aunt writes letters.</li>
+            <li><input type="text" id="ex5-6">? — The children read books.</li>
+            <li><input type="text" id="ex5-7">? — My dad has a sauna.</li>
+            <li><input type="text" id="ex5-8">? — I have a shower in the morning.</li>
+            <li><input type="text" id="ex5-9">? — She puts earphones in the bag.</li>
+            <li><input type="text" id="ex5-10">? — My sister rides a bike.</li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(5)">Проверить</button>
+        <span id="score5" class="score"></span>
+    </div>
+
+    <!-- EXERCISE 6 -->
+    <div class="exercise" id="exercise6">
+        <div class="ex-header">
+            <h2>Exercise 6. Question Words</h2>
+            <button class="reset-btn" onclick="resetExercise(6)">Сбросить</button>
+        </div>
+        <p>Complete the questions with the correct question word: <strong>Who, What, Where, When, Why, How often, What time</strong>.</p>
+        <ol>
+            <li><input type="text" id="ex6-1" class="small"> do you wake up? — At 6:30.</li>
+            <li><input type="text" id="ex6-2" class="small"> does she walk the dog? — In the morning.</li>
+            <li><input type="text" id="ex6-3" class="small"> do they ride? — Their bikes.</li>
+            <li><input type="text" id="ex6-4" class="small"> does he run? — Because he likes sport.</li>
+            <li><input type="text" id="ex6-5" class="small"> do you have a sauna? — On Saturdays.</li>
+            <li><input type="text" id="ex6-6" class="small"> often do you read? — Every day.</li>
+            <li><input type="text" id="ex6-7" class="small"> puts wipes in the bag? — My mum.</li>
+            <li><input type="text" id="ex6-8" class="small"> do you do gardening? — In the garden.</li>
+            <li><input type="text" id="ex6-9" class="small"> does she have a shower? — In the morning.</li>
+            <li><input type="text" id="ex6-10" class="small"> do you put in your pocket? — Tissues and sunglasses.</li>
+        </ol>
+        <button class="check-btn" onclick="checkExercise(6)">Проверить</button>
+        <span id="score6" class="score"></span>
+    </div>
+
+    <p class="small-note">Good luck! 🍀 Проверка регистронезависимая и допускает варианты с полной формой (do not / does not).</p>
+
+    <script>
+        // ---------- Helper: normalize ----------
+        function normalize(str) {
+            if (typeof str !== 'string') return '';
+            let s = str.toLowerCase().trim();
+            s = s.replace(/\s+/g, ' ');
+            // remove final punctuation . ? !
+            s = s.replace(/[.?!]+$/, '');
+            // expand common contractions for consistent comparison
+            s = s.replace(/\bdon't\b/g, "do not");
+            s = s.replace(/\bdoesn't\b/g, "does not");
+            s = s.replace(/\bdo not\b/g, "do not");
+            s = s.replace(/\bdoes not\b/g, "does not");
+            // also handle "do n't" -> "do not"
+            s = s.replace(/\bdo n't\b/g, "do not");
+            s = s.replace(/\bdoes n't\b/g, "does not");
+            return s;
+        }
+
+        // ---------- Check single answer ----------
+        function checkAnswer(inputId, correctAnswers) {
+            var input = document.getElementById(inputId);
+            if (!input) return false;
+            var user = normalize(input.value);
+            for (var i = 0; i < correctAnswers.length; i++) {
+                var expected = normalize(correctAnswers[i]);
+                if (user === expected) {
+                    input.classList.add('correct');
+                    input.classList.remove('incorrect');
+                    return true;
+                }
+            }
+            input.classList.add('incorrect');
+            input.classList.remove('correct');
+            return false;
+        }
+
+        // ---------- Reset exercise ----------
+        function resetExercise(exNum) {
+            var container = document.getElementById('exercise' + exNum);
+            if (!container) return;
+            var inputs = container.querySelectorAll('input[type="text"]');
+            for (var i = 0; i < inputs.length; i++) {
+                inputs[i].value = '';
+                inputs[i].classList.remove('correct', 'incorrect');
+            }
+            var scoreSpan = document.getElementById('score' + exNum);
+            if (scoreSpan) scoreSpan.textContent = '';
+        }
+
+        // ---------- Main check ----------
+        function checkExercise(exNum) {
+            var total = 0;
+            var correct = 0;
+            var scoreSpan = document.getElementById('score' + exNum);
+            if (!scoreSpan) return;
+
+            // Define answer maps per exercise
+            var answers = {};
+
+            if (exNum === 1) {
+                answers = {
+                    'ex1-1': ['wake up'],
+                    'ex1-2': ['walks'],
+                    'ex1-3': ['ride'],
+                    'ex1-4': ['runs'],
+                    'ex1-5': ['writes'],
+                    'ex1-6': ['read'],
+                    'ex1-7': ['does gardening', 'does the gardening', 'gardens'],
+                    'ex1-8': ['have'],
+                    'ex1-9': ['has'],
+                    'ex1-10': ['put']
+                };
+            } else if (exNum === 2) {
+                answers = {
+                    'ex2-1': ["I don't ride a bike to school", "I do not ride a bike to school"],
+                    'ex2-2': ["She doesn't walk the dog in the evening", "She does not walk the dog in the evening"],
+                    'ex2-3': ["They don't do gardening on Sunday", "They do not do gardening on Sunday"],
+                    'ex2-4': ["He doesn't run fast", "He does not run fast"],
+                    'ex2-5': ["We don't write letters", "We do not write letters"],
+                    'ex2-6': ["You don't read books every day", "You do not read books every day"],
+                    'ex2-7': ["My friend doesn't have a sauna every day", "My friend does not have a sauna every day"],
+                    'ex2-8': ["I don't wake up at 6 o'clock", "I do not wake up at 6 o'clock"],
+                    'ex2-9': ["She doesn't have a shower in the morning", "She does not have a shower in the morning"],
+                    'ex2-10': ["He doesn't put tissues, wipes, sunglasses and earphones in his bag",
+                        "He does not put tissues, wipes, sunglasses and earphones in his bag"
+                    ]
+                };
+            } else if (exNum === 3) {
+                // questions and short answers are checked separately
+                var qAnswers = {
+                    'ex3-q1': ['Do you wake up early?', 'Do you wake up early'],
+                    'ex3-q2': ['Does she walk the dog after school?', 'Does she walk the dog after school'],
+                    'ex3-q3': ['Do they ride their bikes in the park?', 'Do they ride their bikes in the park'],
+                    'ex3-q4': ['Does he write in his notebook?', 'Does he write in his notebook'],
+                    'ex3-q5': ['Do you read books?', 'Do you read books'],
+                    'ex3-q6': ['Does your friend run in the morning?', 'Does your friend run in the morning'],
+                    'ex3-q7': ['Does she put her earphones in her bag?', 'Does she put her earphones in her bag'],
+                    'ex3-q8': ['Do we have a shower every day?', 'Do we have a shower every day'],
+                    'ex3-q9': ['Does he have a sauna on Fridays?', 'Does he have a sauna on Fridays'],
+                    'ex3-q10': ['Do they do gardening at the weekend?', 'Do they do gardening at the weekend']
+                };
+                var aAnswers = {
+                    'ex3-a1': ['Yes, I do.', 'Yes, I do'],
+                    'ex3-a2': ['No, she doesn\'t.', 'No, she does not.', 'No, she doesn\'t'],
+                    'ex3-a3': ['Yes, they do.', 'Yes, they do'],
+                    'ex3-a4': ['No, he doesn\'t.', 'No, he does not.', 'No, he doesn\'t'],
+                    'ex3-a5': ['Yes, I do.', 'Yes, I do'],
+                    'ex3-a6': ['Yes, he does.', 'Yes, he does', 'Yes, my friend does.'],
+                    'ex3-a7': ['No, she doesn\'t.', 'No, she does not.', 'No, she doesn\'t'],
+                    'ex3-a8': ['Yes, we do.', 'Yes, we do'],
+                    'ex3-a9': ['No, he doesn\'t.', 'No, he does not.', 'No, he doesn\'t'],
+                    'ex3-a10': ['Yes, they do.', 'Yes, they do']
+                };
+                // check questions
+                for (var qId in qAnswers) {
+                    total++;
+                    if (checkAnswer(qId, qAnswers[qId])) correct++;
+                }
+                // check short answers
+                for (var aId in aAnswers) {
+                    total++;
+                    if (checkAnswer(aId, aAnswers[aId])) correct++;
+                }
+                scoreSpan.textContent = ' ' + correct + ' / ' + total;
+                scoreSpan.style.color = correct === total ? '#28b463' : '#e67e22';
+                return;
+            } else if (exNum === 4) {
+                answers = {
+                    'ex4-1': ['What time do you wake up?', 'What time do you wake up'],
+                    'ex4-2': ['Where does she walk the dog?', 'Where does she walk the dog'],
+                    'ex4-3': ['When does he do gardening?', 'When does he do gardening'],
+                    'ex4-4': ['Why do they ride their bikes?', 'Why do they ride their bikes'],
+                    'ex4-5': ['How often does your friend run?', 'How often does your friend run',
+                        'How often does my friend run?'],
+                    'ex4-6': ['What do you put in your bag?', 'What do you put in your bag',
+                        'What do I put in my bag?'],
+                    'ex4-7': ['When do we have a sauna?', 'When do we have a sauna'],
+                    'ex4-8': ['Why do you read before bed?', 'Why do you read before bed'],
+                    'ex4-9': ['Where does she write letters?', 'Where does she write letters'],
+                    'ex4-10': ['How often does he have a shower?', 'How often does he have a shower']
+                };
+            } else if (exNum === 5) {
+                answers = {
+                    'ex5-1': ['Who wakes up early?', 'Who wakes up early'],
+                    'ex5-2': ['Who walks the dog?', 'Who walks the dog'],
+                    'ex5-3': ['Who does gardening?', 'Who does gardening'],
+                    'ex5-4': ['Who runs in the park?', 'Who runs in the park'],
+                    'ex5-5': ['Who writes letters?', 'Who writes letters'],
+                    'ex5-6': ['Who reads books?', 'Who reads books'],
+                    'ex5-7': ['Who has a sauna?', 'Who has a sauna'],
+                    'ex5-8': ['Who has a shower in the morning?', 'Who has a shower in the morning'],
+                    'ex5-9': ['Who puts earphones in the bag?', 'Who puts earphones in the bag'],
+                    'ex5-10': ['Who rides a bike?', 'Who rides a bike']
+                };
+            } else if (exNum === 6) {
+                answers = {
+                    'ex6-1': ['What time'],
+                    'ex6-2': ['When'],
+                    'ex6-3': ['What'],
+                    'ex6-4': ['Why'],
+                    'ex6-5': ['When'],
+                    'ex6-6': ['How often'],
+                    'ex6-7': ['Who'],
+                    'ex6-8': ['Where'],
+                    'ex6-9': ['When'],
+                    'ex6-10': ['What']
+                };
+            }
+
+            // Check all answers for exercises 1,2,4,5,6
+            for (var id in answers) {
+                if (answers.hasOwnProperty(id)) {
+                    total++;
+                    if (checkAnswer(id, answers[id])) correct++;
+                }
+            }
+
+            scoreSpan.textContent = ' ' + correct + ' / ' + total;
+            scoreSpan.style.color = correct === total ? '#28b463' : '#e67e22';
+        }
+    </script>
+
+</body>
+</html>
